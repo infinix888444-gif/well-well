@@ -1,0 +1,6 @@
+{
+  "name": "Well Well Clinic - Professional Healthcare & Appointments",
+  "description": "Modern, trustworthy doctor clinic website with online appointment booking, doctor profile, services, clinic timings, interactive gallery, and direct WhatsApp/phone contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
